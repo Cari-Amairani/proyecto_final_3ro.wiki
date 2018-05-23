@@ -1,7 +1,6 @@
 1. Portada 
 2. Indice
 3. Código de Ética y Conducta 
-    3.1 Valores de la empresa
 4. Introducción
     4.1 Contenido del MO
 5. Antecedentes
