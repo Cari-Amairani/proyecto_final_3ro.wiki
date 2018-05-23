@@ -1,9 +1,5 @@
 1. Portada 
-    1.1 Logo
-    1.2 Titulo
-    1.3 Fecha de creación 
 2. Indice
-    2.1 Tabla de contenido
 3. Código de Ética y Conducta 
     3.1 Valores de la empresa
 4. Introducción
