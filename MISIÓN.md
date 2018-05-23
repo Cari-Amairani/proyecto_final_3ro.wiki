@@ -1,0 +1,1 @@
+Es la meta general de la organización 
