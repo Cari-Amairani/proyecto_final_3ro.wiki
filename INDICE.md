@@ -4,7 +4,7 @@
 4. Introducción
 5. Antecedentes
 6. Marco Jurídico - Administrativo  
-7.Atribuciones 
+7. Atribuciones 
 8. Misión
 9. Visión
 10. Estructura Organica
