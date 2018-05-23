@@ -3,7 +3,6 @@
 3. Código de Ética y Conducta 
 4. Introducción
 5. Antecedentes
-    5.1 Breve historia de la empresa
 6. Marco Jurídico - Administrativo  
 7.Atribuciones 
     7.1 Reglamento de la empresa
