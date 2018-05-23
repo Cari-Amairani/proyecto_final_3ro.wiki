@@ -2,7 +2,6 @@
 2. Indice
 3. Código de Ética y Conducta 
 4. Introducción
-    4.1 Contenido del MO
 5. Antecedentes
     5.1 Breve historia de la empresa
 6. Marco Jurídico - Administrativo  
